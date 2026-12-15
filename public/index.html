@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>game-space-invaders | @jmjlabs Swarm & Destructible Voxel Engine</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="layout">
+    <header class="topbar">
+      <div class="brand">
+        <span class="badge">jmjlabs</span>
+        <h1>game-space-invaders</h1>
+      </div>
+      <div class="controls">
+        <button id="start-btn" type="button" class="btn btn-primary">New Game</button>
+        <button id="pause-btn" type="button" class="btn">Pause</button>
+        <button id="sound-btn" type="button" class="btn">Audio: On</button>
+      </div>
+    </header>
+
+    <section class="stage-wrap">
+      <canvas id="invaders-canvas" width="800" height="600" aria-label="Space Invaders Arena"></canvas>
+    </section>
+
+    <footer class="statusbar">
+      <div class="keyhints">
+        <span><strong>Move Cannon:</strong> &larr; / &rarr; or A / D</span>
+        <span><strong>Fire Laser:</strong> Space / W / &uarr;</span>
+        <span><strong>Pause:</strong> P</span>
+      </div>
+      <div class="telemetry" id="telemetry">5x11 Formation | Voxel Bunkers Ready</div>
+    </footer>
+  </main>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

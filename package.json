@@ -1,0 +1,16 @@
+{
+  "name": "@jmjlabs/game-space-invaders",
+  "version": "1.0.0",
+  "description": "Fixed-timestep HTML5 Canvas Space Invaders arcade engine featuring 5x11 synchronized swarm kinematics, voxel-erodible defensive bunkers, mystery UFO encounters, and tempo-adaptive audio.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "test": "bun test",
+    "lint": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "bun-types": "^1.2.0",
+    "typescript": "^5.7.0"
+  }
+}
