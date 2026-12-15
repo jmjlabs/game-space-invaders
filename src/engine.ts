@@ -453,7 +453,14 @@ export class SpaceInvadersEngine {
       }
     }
 
-    this.projectiles = this.projectiles.filter((p) => p.active);
+    let writeIdx = 0;
+    for (let i = 0; i < this.projectiles.length; i++) {
+      const p = this.projectiles[i]!;
+      if (p.active) {
+        this.projectiles[writeIdx++] = p;
+      }
+    }
+    this.projectiles.length = writeIdx;
   }
 
   private checkWaveOrInvasionStatus(): void {
@@ -472,7 +479,7 @@ export class SpaceInvadersEngine {
 
     if (aliveCount === 0) {
       this.wave += 1;
-      this.projectiles = [];
+      this.projectiles.length = 0;
       this.spawnWaveFormation(this.wave);
       this.emit({ type: "WAVE_CLEARED", wave: this.wave });
     }
